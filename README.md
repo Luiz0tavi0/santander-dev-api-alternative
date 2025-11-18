@@ -1,0 +1,1 @@
+API Simples para uso no Desafio de código "Explorando IA Generativa em um Pipeline de ETL com Python"
