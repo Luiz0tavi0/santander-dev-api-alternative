@@ -11,7 +11,7 @@ Faker.seed(0)
 
 app = FastAPI(
     title="Bank Customer API",
-    description="API para gerenciamento de clientes bancários - Cada correntista tem apenas user_id e owner_id",
+    description="API para gerenciamento de clientes bancários",
     version="1.0.0",
     docs_url="/docs",
     redoc_url="/redoc"
